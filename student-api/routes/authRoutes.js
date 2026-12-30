@@ -13,7 +13,7 @@ router.post("/register", async (req, res, next) => {
   }
 
   const username = req.body.username.trim();
-  const role = req.body.role ?? "staff";
+  const role = "staff";
 
   try {
     const passwordHash = await bcrypt.hash(req.body.password, 10);
